@@ -1,5 +1,0 @@
-* Welcome to the documentation for asc!
-** What is asc:
-Asc is an in-development UI toolkit for terminal apps. It aims to replace ancient and cumbersome standards: weird escape codes, non-standard theming, curses, among other hills in application development. It is currently at an elementary stage, and is NOT feature complete. 
-Its defining feature is the hardware abstraction (asc_screen.py). This is a class imported by the main UI that includes all hardware specific items, including escape codes, setting terminal modes, and other items that do not apply on all machines. The asc toolkit uses these functions in its class, allowing asc apps to run anywhere provided there is an asc_screen class for the machine.
-
