@@ -17,3 +17,5 @@ The window is initialized as below ("screen_object" is the screen object made ab
 #+BEGIN_SRC python
   window_obj = asc.window(screen_object, title="win_title", bg_color="red")
 #+END_SRC
+
+To build your UI, you will use methods on the window object (example: window_object.write()...) using functions as described on the UI Functions page.
