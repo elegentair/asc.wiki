@@ -11,7 +11,7 @@ Next, you must make an asc UI window. You must pass the screen class into the wi
 - Background Color ("bg_color", color options are: "red", "green", "yellow", "blue", "magenta", "cyan", and "base_bg" ("base_bg" is the default background color of the terminal))
 - Borders (DEPRECATED, do not use)
 - UI Dictionary (this is not meant to be modified by the developer. It is a dictionary of all UI properties in the window, useful for re-initialization when app is resized)
-- String Text ("self.str_text," stores current text input, not meant to be modified)
+- String Text ("strtxt," stores current text input, not meant to be modified)
 
 The window is initialized as below ("screen_obj" is the screen object made above):
 #+BEGIN_SRC python
