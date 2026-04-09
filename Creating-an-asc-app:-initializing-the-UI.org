@@ -13,7 +13,7 @@ Next, you must make an asc UI window. You must pass the screen class into the wi
 - UI Dictionary (this is not meant to be modified by the developer. It is a dictionary of all UI properties in the window, useful for re-initialization when app is resized)
 - String Text ("strtxt," stores current text input, not meant to be modified)
 
-The window is initialized as below ("screen_obj" is the screen object made above):
+The window is initialized as below ("screen_object" is the screen object made above):
 #+BEGIN_SRC python
   window_obj = asc.window(screen_object, title="win_title", bg_color="red")
 #+END_SRC
