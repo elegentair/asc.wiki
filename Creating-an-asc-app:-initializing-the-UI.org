@@ -7,7 +7,7 @@ To initialize asc, you must import both the asc.py and asc_screen.py files into 
 #+END_SRC
 Next, you must make an asc UI window. You must pass the screen class into the window, as the methods in the class directly use the screen. It is not necessary to directly call methods from the screen class. If needed, see the screen class documentation page (coming soon). Other parameters when making the window include:
 - Window Title ("title")
-- Background Window Character (bg, defaults to the space character. As an example, to make a window filled with "*" characters as the background, set this equal to "*". For most uses, it is NOT recommended to change.)
+- Background Window Character (bg, defaults to the space character. As an example, to make a window filled with "O" characters as the background, set this equal to "O". For most uses, it is NOT recommended to change.)
 - Background Color ("bg_color", color options are: "red", "green", "yellow", "blue", "magenta", "cyan", and "base_bg" ("base_bg" is the default background color of the terminal))
 - Borders (DEPRECATED, do not use)
 - UI Dictionary (this is not meant to be modified by the developer. It is a dictionary of all UI properties in the window, useful for re-initialization when app is resized)
