@@ -1,0 +1,17 @@
+** This page details all main methods included in the asc toolkit to be used on the window object.
+
+*** draw_win():
+This method draws the window. *It is NOT meant to be triggered by the app dev, but is useful for debugging.*
+*** write()
+This method allows text to be freely placed on the screen. It is not preferred to be used by developers directly, as it relies on placing text at specific lines and columns, presenting undesired behavior when resizing. Its parameters (in order) are:
+- "text" (the text to be written)
+- "startline" (line of screen to start text on, defaults to 1)
+- "startcol" (column of screen to start text on, defaults to 1)
+- "endline" (line of the screen to end text on, defaults to "max" (max being the furthest line down))
+- "endcol" (column of the screen to end text on, defaults to "max" (max being the furthest column to the right))
+- "color" (color of text, options include "red", "green", "yellow", "blue", "magenta", "cyan", and "base_text" (the terminal base text color))
+- "bg_color" (background color of text to be written, color options are: “red”, “green”, “yellow”, “blue”, “magenta”, “cyan”, and “base_win_bg” (“base_win_bg” is the set background color of the window, and is the default option)
+- "wrapping" (True or False, if true text will be wrapped by character, default value is true)
+*** input_write()
+This method allows the user to type in text to be written to the screen. The string typed by the user is returned. Its parameters are the exact same as the write() method (listed directly above).
+
