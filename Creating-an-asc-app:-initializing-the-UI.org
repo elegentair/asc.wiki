@@ -9,6 +9,7 @@ Next, you must make an asc UI window. You must pass the screen class into the wi
 - Window Title ("title")
 - Background Window Character (bg, defaults to the space character. As an example, to make a window filled with "O" characters as the background, set this equal to "O". For most uses, it is NOT recommended to change.)
 - Background Color ("bg_color", color options are: "red", "green", "yellow", "blue", "magenta", "cyan", and "base_bg" ("base_bg" is the default background color of the terminal))
+- Grid Multiplier ("grid_mult". The window always stores a 10 x 10 grid of widget locations. This does not necessitate size, but serves as a way to track positions of widgets on the screen. Each widget takes up one spot in the grid, regardless of size. If one needs more than 10 widgets vertically or horizontally (advice: start with 10 first, and if more are needed then increase) the grid multiplier can be used. For example, a grid multiplier of 2 would generate a 20x20 grid instead of a 10x10 grid.
 - Borders (DEPRECATED, do not use)
 - UI Dictionary (this is not meant to be modified by the developer. It is a dictionary of all UI properties in the window, useful for re-initialization when app is resized)
 - String Text ("strtxt," stores current text input, not meant to be modified)
